@@ -1,6 +1,6 @@
 public class HRDemo {
     public static void main(String args[]) {
-        FullTime fred = new Fulltime("Flinstone, Fred", 2013, "BR-1", 75000.1234);
+        FullTime fred = new FullTime("Flinstone, Fred", 2013, "BR-1", 75000.1234);
 
         Adjunct barney = new Adjunct("Rubble, Barney", 2014, "BR-2", 320, 60.55);
 
@@ -21,10 +21,10 @@ public class HRDemo {
             System.out.println("Employee"+(i+1)+"\n"+staff[i]);
         
         if (wilma.equals(wilma2))
-            wilma.setName(wimla2.getName());
-        
+            wilma.setName(wilma2.getName());
 
-        Employee[] staff2 = {fred, barnet, wilma, betty};
+
+        Employee[] staff2 = {fred, barney, wilma, betty};
 
         for (int i = 0; i < staff.length; i++)
             System.out.println("Employee"+(i+1)+"\n"+staff[i]);

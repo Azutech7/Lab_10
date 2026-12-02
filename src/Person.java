@@ -16,7 +16,7 @@ public class Person {
     }
 
     public void setName(String inName) {
-        name = newName;
+        name = inName;
     }
 
     public String toString() {
