@@ -18,7 +18,7 @@ public class Employee extends Person {
 
     public boolean equals(Object o) {
         if (o instanceof Employee)
-            return idNum != null && idNum.equalsIgnoreCase( ((Employee)o).getIdNum() );
+            return idNum != null && idNum.equalsIgnoreCase( ((Employee)o).idNum );
         return false;
     }
 
