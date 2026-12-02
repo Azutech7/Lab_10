@@ -23,7 +23,7 @@ public class FullTime extends Employee {
      * @param inName name of Person
      * @param inHireYear year of hire of Employee
      * @param inIdNum ID number of Employee
-     * @param salary salary of FullTime employee
+     * @param inSalary salary of FullTime employee
      */
     public FullTime(String inName, int inHireYear, String inIdNum, double inSalary) {
         super(inName, inHireYear, inIdNum);

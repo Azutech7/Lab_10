@@ -8,6 +8,7 @@
 public class Person {
     private String name;
 
+    /** Simulated representation of the current year */
     public static final int CURRENT_YEAR = 2026;
 
     /**
