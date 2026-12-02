@@ -1,3 +1,10 @@
+/**
+ * Demos the functionality of the Person, Employee, FullTime, and Adjunct classes
+ * 
+ * @author Mason Heuberger, mheuberger@student.sdccd.edu
+ * @version 1.0
+ * @since 2026-12-02
+ */
 public class HRDemo {
     public static void main(String args[]) {
         FullTime fred = new FullTime("Flinstone, Fred", 2013, "BR-1", 75000.1234);
