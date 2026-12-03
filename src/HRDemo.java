@@ -27,8 +27,13 @@ public class HRDemo {
         for (int i = 0; i < staff.length; i++)
             System.out.println("Employee"+(i+1)+"\n"+staff[i]+"\n");
         
-        if (wilma.equals(wilma2))
+        if (wilma.equals(wilma2)) {
+            System.out.println("wilma and wilma2 are the same person: true\n");
             wilma.setName(wilma2.getName());
+        } else {
+            System.out.println("wilma and wilma2 are the same person: false\n");
+        }
+            
 
 
         Employee[] staff2 = {fred, barney, wilma, betty};
