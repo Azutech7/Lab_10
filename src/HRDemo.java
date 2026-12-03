@@ -25,7 +25,7 @@ public class HRDemo {
         Employee[] staff = {fred, barney, wilma, betty, wilma2};
 
         for (int i = 0; i < staff.length; i++)
-            System.out.println("Employee"+(i+1)+"\n"+staff[i]);
+            System.out.println("Employee"+(i+1)+"\n"+staff[i]+"\n");
         
         if (wilma.equals(wilma2))
             wilma.setName(wilma2.getName());
@@ -33,7 +33,7 @@ public class HRDemo {
 
         Employee[] staff2 = {fred, barney, wilma, betty};
 
-        for (int i = 0; i < staff.length; i++)
-            System.out.println("Employee"+(i+1)+"\n"+staff[i]);
+        for (int i = 0; i < staff2.length; i++)
+            System.out.println("Employee"+(i+1)+"\n"+staff2[i]+"\n");
     }
 }

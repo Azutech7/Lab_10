@@ -53,7 +53,7 @@ public class Employee extends Person {
      * @return years worked at the company
      */
     public int getServiceYears() {
-        return hireYear - CURRENT_YEAR;
+        return CURRENT_YEAR - hireYear;
     }
 
     /**
@@ -101,7 +101,7 @@ public class Employee extends Person {
     public String toString() {
         String str = super.toString();
         str += "\nID Number: "+idNum;
-        str += "\nYear Hired: "+hireYear+" Years of Service: "+getServiceYears();
+        str += "\nYear Hired: "+hireYear+", Years of Service: "+getServiceYears();
 
         return str;
     }
