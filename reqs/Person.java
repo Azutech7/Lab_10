@@ -3,7 +3,7 @@
  * 
  * @author Mason Heuberger, mheuberger@student.sdccd.edu
  * @version 1.0
- * @since 2026-12-02
+ * @since 2026-12-05
  */
 public class Person {
     private String name;
@@ -51,6 +51,7 @@ public class Person {
      * 
      * @return the formatted String
      */
+    @Override
     public String toString() {
         return "Name: "+name;
     }

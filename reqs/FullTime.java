@@ -3,7 +3,7 @@
  * 
  * @author Mason Heuberger, mheuberger@student.sdccd.edu
  * @version 1.0
- * @since 2026-12-02
+ * @since 2026-12-05
  */
 public class FullTime extends Employee {
     private double salary;
@@ -64,6 +64,7 @@ public class FullTime extends Employee {
      * 
      * @return the formatted String
      */
+    @Override
     public String toString() {
         String str = super.toString();
         str += "\nSalary: $%,.2f".formatted(salary);

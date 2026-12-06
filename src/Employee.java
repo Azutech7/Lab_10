@@ -3,7 +3,7 @@
  * 
  * @author Mason Heuberger, mheuberger@student.sdccd.edu
  * @version 1.0
- * @since 2026-12-03
+ * @since 2026-12-05
  */
 public class Employee extends Person {
     private int hireYear;
@@ -41,6 +41,7 @@ public class Employee extends Person {
      * 
      * @return {@code true} if the Employees are the same; {@code false} otherwise
      */
+    @Override
     public boolean equals(Object o) {
         if (o instanceof Employee)
             return idNum != null && idNum.equalsIgnoreCase( ((Employee)o).idNum );
@@ -98,6 +99,7 @@ public class Employee extends Person {
      * 
      * @return the formatted String
      */
+    @Override
     public String toString() {
         String str = super.toString();
         str += "\nID Number: "+idNum;

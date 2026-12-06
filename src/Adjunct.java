@@ -3,7 +3,7 @@
  * 
  * @author Mason Heuberger, mheuberger@student.sdccd.edu
  * @version 1.0
- * @since 2026-12-02
+ * @since 2026-12-05
  */
 public class Adjunct extends Employee {
     private double hours, hrRate;
@@ -119,6 +119,7 @@ public class Adjunct extends Employee {
      * 
      * @return the formatted String
      */
+    @Override
     public String toString() {
         String str = super.toString();
         str += "\nHours: "+hours+", Hourly Rate: "+hrRate+", and Salary: $%,.2f".formatted(getSalary());
